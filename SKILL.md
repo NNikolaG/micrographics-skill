@@ -1,6 +1,6 @@
 ---
 name: micrographics
-description: Designs interfaces, lockups, logos, and editorial blocks in the micrographic style — single-ink type-and-rule compositions built from a bold grotesk hero word, mono uppercase metadata (codes, coordinates, seasons, counters), hairline rules with terminals, ruler and dimension scales, dot sequences, and one geometric emblem. Covers composition grids, type scale, the element catalog with CSS and SVG recipes, honest metadata, motion, dark mode, and small screens. Use when asked for micrographics, a "technical label", "spec sheet", "tag", or "Swiss data" look, to restyle a page, login, header, footer, card, or logo in that style, or to make a lockup or badge from a brand name.
+description: Designs interfaces, lockups, logos, and editorial blocks in the micrographic style — single-ink type-and-rule compositions with a bold grotesk hero word, mono uppercase metadata, hairline rules, scales, dot sequences, and one geometric emblem. Use when asked for micrographics, a "technical label", "spec sheet", or "Swiss data" look, to restyle a page, login, header, footer, card, or logo in that style, or to make a lockup or badge from a brand name.
 ---
 
 # Micrographics
@@ -97,7 +97,7 @@ Each element has a CSS or SVG recipe in [references/elements.md](references/elem
 
 **Glyphs** — set in the type, at text size.
 - `⌖` crosshair (circle + cross), `+`, `©`, `Ø`.
-- **No `✦` stars by default.** In product work they read as decoration (user feedback, 2026-12-16). Use one only if the user asks for it.
+- **No `✦` stars by default.** In product work they read as decoration. Use one only if the user asks for it.
 - A crosshair or `+` may sit **inside the counter of one hero letter** (an O, a D, a Q). Only one letter per hero word, and only when the mark means something (a target, a location).
 
 **Emblems** — one per composition, drawn as hairline SVG.
@@ -110,9 +110,9 @@ Each element has a CSS or SVG recipe in [references/elements.md](references/elem
 - `orbit` — overlapping tilted ellipses.
 - `chain` — n overlapping circles strung on one horizontal line. When n is a real count (slides, steps), it doubles as a step indicator: the current circle filled.
 - `monogram` — one letter in a rounded-rectangle outline, like a keycap or a ® sign.
-- `pictogram` — a solid shape built only from rectangles (flag bars, rack banks). Our product mark belongs here.
+- `pictogram` — a solid shape built only from rectangles (flag bars, rack banks). A product's own logo mark usually belongs here.
 
-**For a product logo, keep the mark tiny and solid**: a few filled shapes at text height beside the brand line, like two rack banks with one open location. A dial or seal full of ticks and dots was rejected as too detailed (user feedback, 2026-12-16); save dials for editorial plates and illustrations.
+**For a product logo, keep the mark tiny and solid**: a few filled shapes at text height beside the brand line. A dial or seal full of ticks and dots reads as too detailed at that size; save dials for editorial plates and illustrations.
 
 Draw a subject-specific emblem when the product has one: for a warehouse, rack uprights as a sonar-like stack, a pallet as a vesica of two boxes, a seal with the site code. The emblem is a mark, not an illustration: under 12 shapes.
 
@@ -133,10 +133,11 @@ Write the mapping in one sentence before building, like "one filled dot is one s
 
 When the style is applied to a working screen (a login, a form, a dashboard header):
 
-- **Know the audience.** For operational software (a WMS, an ERP) used by warehouse and logistics staff, take only order, type, and real data from this style. Strips with `>>>`, circle chains, chevrons, brackets, and hatch were rejected there as "too designerly" (user feedback, 2026-12-16): those users read software like SAP. Propose a new instrument only when it carries a fact they need, such as the app version.
+- **The project's design language wins.** If the project has its own design rules (a DESIGN.md, design tokens, a component library), follow them where they conflict with this skill, and take from here only what they leave open.
+- **Know the audience.** For operational software (a WMS, an ERP, an internal or field tool) whose users read software like SAP, take only order, type, and real data from this style. Strips with `>>>`, circle chains, chevrons, brackets, and hatch read as too designerly there. Propose a new instrument only when it carries a fact they need, such as the app version.
 
 - **Controls stay plain.** Inputs are flat with a hairline border and square or near-square corners. The primary button is solid ink with surface-coloured text. Secondary buttons are outline with mono caps text.
-- **A primary action may be a `strip`**: the label cell plus an inverted `>>>` cell at the right edge. The whole strip is one `<button>`; the arrows are `aria-hidden`.
+- **A primary action may be a `strip`**: the label cell plus an inverted `>>>` cell at the right edge. The whole strip is one `<button>`; the arrows are `aria-hidden`. Not in operational software (see above).
 - **Labels are data voice** with an index: `01 USERNAME`, `02 PASSWORD`.
 - **Micrographics live at the edges:** top and bottom margins, side panels, footers, empty states. The task area stays calm.
 - **Reuse tokens.** Map the ink to the text token, the surface to the surface token, rules to the text token at 100% or a muted mix. No new colours.
@@ -162,7 +163,7 @@ Swap ink and surface. Keep hairlines at full ink or a light mix; do not darken t
 - Drop instruments before meta, and meta before the tagline. The hero and the brand line stay.
 - Vertical dividers become horizontal rules.
 - Do not load decorative SVG or emblem animations that are hidden at that width.
-- Keep data text at 0.65rem or above; tracking at 0.1em or below so lines do not wrap.
+- Keep data text at 0.65rem or above, and tighten its tracking to 0.1em or below (an intentional override of the 0.1–0.2em default) so lines do not wrap.
 
 ## Motion
 
